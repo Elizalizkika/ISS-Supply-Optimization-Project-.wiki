@@ -1,4 +1,4 @@
-Barrios ISS Supply Optimization Project
+# Barrios ISS Supply Optimization Project
 
 ## 1. Team Information:
 **Team Name:** To The Moon!

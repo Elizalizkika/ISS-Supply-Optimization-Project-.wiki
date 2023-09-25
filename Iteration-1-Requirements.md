@@ -25,4 +25,7 @@ Develop predictive models to answer questions like the percent difference betwee
 ## 6. Key use-cases:
 
 ## 7. Architecture:
+**Web Page**
+
+Due to the security, users without login are prohibited to access data.
 

@@ -6,8 +6,17 @@
 **Team Members:** Sundarith Heng, Chaeyeon Seo, Elizabeth Robles, Seunghyun Cho, Luis Arreola
 
 ## 2. Vision Statement:
+The project's mission is to evaluate and provide valuable insights and predictions regarding consumable usage rates, resupply logistics constraints, and the accuracy of previous projections. These insights will be based on various factors, including the ISS vehicle traffic schedule, crew complement, minimum supply thresholds, and historical supply actuals. The ultimate goal is to enhance the efficiency and effectiveness of supply management for the International Space Station (ISS) by leveraging data-driven analysis and predictive modeling.
 
 ## 3. Feature List:
+1. User Authentication and Permissions:
+Ensure secure access to the application by implementing user authentication and role-based permissions. Different users or groups may have different levels of access and capabilities.
+2. Data Import and Integration:
+The app should allow users to import and integrate the provided data sets including ISS Inventory Management System (IMS) data and ISS Flight Plan data. It should support common data formats and provide options for data preprocessing.
+3. Data Exploration and Visualization:
+Provide tools for exploring the data visually. Users should be able to generate various charts and graphs to gain insights from the data, such as historical trends, patterns, and correlations.
+4. Predictive Modeling:
+Develop predictive models to answer questions like the percent difference between historical usage rate assumptions and actual rates, resupply quantity calculations, and identify potential violations of minimum supply thresholds. Machine learning algorithms can be used for this purpose
 
 ## 4. UML Use Case Diagram:
 

@@ -28,4 +28,5 @@ Develop predictive models to answer questions like the percent difference betwee
 **Web Page**
 
 Due to the security, users without login are prohibited to access data.
+![EditSave_2023_09_25_11_03_02](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/224842b6-c8fc-446b-b607-6934276dce3b)
 

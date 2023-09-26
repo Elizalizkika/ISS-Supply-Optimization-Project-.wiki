@@ -36,6 +36,29 @@ Develop predictive models to answer questions like the percent difference betwee
 * Email Provider
 
 **Use Cases:**
+1. **Evaluate Historical Consumable Usage**:
+    - **Actor**: Data Analysts, Database
+    - **Description**: Analyze data stored in the database to assess past consumption rates. This provides insights into how consumables have been used historically on the ISS, offering a foundation for predictive modeling and further analysis.
+  
+2. **Ensure Data is Readable**:
+    - **Actor**: Data Analysts, System Admin
+    - **Description**: Before any data analysis can occur, it's essential to ensure that the data is in a readable and usable format. This use case involves checking data for missing values, incorrect formats, or any other anomalies that might hinder analysis.
+  
+3. **Predict Future Consumable Needs**:
+    - **Actor**: Data Analysts, Predictive Modeling
+    - **Description**: Utilizing the historical data as a base, predictive models will be used to forecast future consumable needs. This involves identifying which consumables will be required in the coming years based on past trends and other parameters.
+  
+4. **Identify Potential Violations of Supply Thresholds**:
+    - **Actor**: Predictive Modeling
+    - **Description**: The predictive model will analyze the forecasted consumable needs against planned resupplies and identify any potential shortages. This use case pinpoints times when the ISS might not have enough of a particular consumable, based on projected usage and planned resupply missions.
+  
+5. **Store Information for Processing**:
+    - **Actor**: Database
+    - **Description**: The database system stores all the necessary data (both historical and forecasted) for analysis. This deals with the functions related to data storage, retrieval, and management to facilitate smooth analysis and reporting.
+  
+6. **Input ISS Data**:
+    - **Actor**: System Admin
+    - **Description**: The System Admin is responsible for importing new data into the system. This includes new ISS data or updated records that need to be analyzed. The input can be either manual or automated, depending on the infrastructure.
 
 
 ## 7. Architecture:

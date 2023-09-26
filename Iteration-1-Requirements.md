@@ -26,6 +26,7 @@ Develop predictive models to answer questions like the percent difference betwee
 ## 5. UI Sketches:
 ![image](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/ac97de04-2627-4920-a378-a46cba1d2064)
 ![image](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/9319017e-a028-4f4b-8c5d-1fcfd657b5d5)
+<img src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/77660057/873d8528-dac1-4d50-828f-351fd990c305" width="580" height="400">
 
 ## 6. Key use-cases:
 **Actors:**

@@ -28,6 +28,15 @@ Develop predictive models to answer questions like the percent difference betwee
 ![image](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/9319017e-a028-4f4b-8c5d-1fcfd657b5d5)
 
 ## 6. Key use-cases:
+**Actors:**
+* Client
+* Data Analyst
+* Predictive Modeling
+* Database
+* Email Provider
+
+**Use Cases:**
+
 
 ## 7. Architecture:
 **Web Page**

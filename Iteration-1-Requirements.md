@@ -16,13 +16,15 @@ The app should allow users to import and integrate the provided data sets includ
 3. Data Exploration and Visualization:
 Provide tools for exploring the data visually. Users should be able to generate various charts and graphs to gain insights from the data, such as historical trends, patterns, and correlations.
 4. Predictive Modeling:
-Develop predictive models to answer questions like the percent difference between historical usage rate assumptions and actual rates, resupply quantity calculations, and identify potential violations of minimum supply thresholds. Machine learning algorithms can be used for this purpose
+Develop predictive models to answer questions like the percent difference between historical usage rate assumptions and actual rates, resupply quantity calculations, and identify potential violations of minimum supply thresholds. Machine learning algorithms can be used for this purpose.
+
 
 ## 4. UML Use Case Diagram:
 ![Barrios UML Use Case Diagram drawio](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/82e9ab62-2b9e-4861-856c-5532ebbdb346)
 
 
 ## 5. UI Sketches:
+
 
 ## 6. Key use-cases:
 

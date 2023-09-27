@@ -21,6 +21,6 @@ The project's mission is to evaluate and provide valuable insights and predictio
 ## 8. UML Class diagram(s):
 
 ## 9. Initial Code
-Located in the code section.
+Please add a sentence or two to the wiki under this heading describing your initial implementation.
 
 ## 10. Project Timeline:

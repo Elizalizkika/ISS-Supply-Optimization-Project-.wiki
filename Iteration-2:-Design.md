@@ -21,35 +21,35 @@ The project's mission is to evaluate and provide valuable insights and predictio
 * Email Provider - 
 
 1. **Evaluate Historical Consumable Usage**:
-    - **Actor**: Data Analysts, Database
+    - **Actor(s)**: Data Analysts, Database
     - **Description**: Analyze data stored in the database to assess past consumption rates. This provides insights into how consumables have been used historically on the ISS, offering a foundation for predictive modeling and further analysis.
   
 2. **Ensure Data is Readable**:
-    - **Actor**: Data Analysts, System Admin
+    - **Actor(s)**: Data Analysts, System Admin
     - **Description**: Before any data analysis can occur, it's essential to ensure that the data is in a readable and usable format. This use case involves checking data for missing values, incorrect formats, or any other anomalies that might hinder analysis. This would need to be checked by the data analysts system and the system user to ensure that data is correct for analysis.
   
 3. **Predict Future Consumable Needs**:
-    - **Actor**: Data Analysts, Predictive Modeling
+    - **Actor(s)**: Data Analysts, Predictive Modeling
     - **Description**: Utilizing the historical data as a base, predictive models will be used to forecast future consumable needs. This involves identifying which consumables will be required in the coming years based on past trends and other parameters.
   
 4. **Identify Logistics Challenges**:
-    - **Actor**: Data Analysts, Predictive Modeling
+    - **Actor(s)**: Data Analysts, Predictive Modeling
     - **Description**: Along with predicting future consumable needs, identifying potential challenges in the upcoming logistics plan using predictive modeling will need to be taken into account when predicting future consumable needs. Both the predictive future consumable needs and identifying logistics challenges will be important to creating an accurate output.
 
 5. **Identify Potential Violations of Supply Thresholds**:
-    - **Actor**: Predictive Modeling
+    - **Actor(s)**: Predictive Modeling
     - **Description**: The predictive model will analyze the forecasted consumable needs against planned resupplies and identify any potential shortages. This use case pinpoints times when the ISS might not have enough of a particular consumable, based on projected usage and planned resupply missions.
   
 6. **Store Information for Processing**:
-    - **Actor**: Database
+    - **Actor(s)**: Database
     - **Description**: The database system stores all the necessary data (both historical and forecasted) for analysis. This deals with the functions related to data storage, retrieval, and management to facilitate smooth analysis and reporting. This needs to be correctly setup so that the predictive model can accurately use the data to to make predictions.
   
 7. **Input ISS Data**:
-    - **Actor**: System Admin
+    - **Actor(s)**: System Admin
     - **Description**: The System Admin is responsible for importing new data into the system. This includes new ISS data or updated records that need to be analyzed. The input can be either manual or automated, depending on the infrastructure.
 
 8. **Refine Usage Rate Assumptions**:
-    - **Actor**: System Admin
+    - **Actor(s)**: System Admin
     - **Description**: As data is produced, usage rates may need to be improved or modified in order to ensure data thresholds are accounted for. 
 
 ## 6. Sequence Diagrams: 

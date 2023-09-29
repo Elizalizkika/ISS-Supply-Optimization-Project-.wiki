@@ -25,19 +25,23 @@ The project's mission is to evaluate and provide valuable insights and predictio
     - **Actor**: Data Analysts, Predictive Modeling
     - **Description**: Utilizing the historical data as a base, predictive models will be used to forecast future consumable needs. This involves identifying which consumables will be required in the coming years based on past trends and other parameters.
   
-4. **Identify Potential Violations of Supply Thresholds**:
+4. **Identify Logistics Challenges**:
+    - **Actor**: Data Analysts, Predictive Modeling
+    - **Description**: Along with predicting future consumable needs, identifying potential challenges in the upcoming logistics plan using predictive modeling will need to be taken into account when predicting future consumable needs. Both the predictive future consumable needs and identifying logistics challenges will be important to creating an accurate output.
+
+5. **Identify Potential Violations of Supply Thresholds**:
     - **Actor**: Predictive Modeling
     - **Description**: The predictive model will analyze the forecasted consumable needs against planned resupplies and identify any potential shortages. This use case pinpoints times when the ISS might not have enough of a particular consumable, based on projected usage and planned resupply missions.
   
-5. **Store Information for Processing**:
+6. **Store Information for Processing**:
     - **Actor**: Database
     - **Description**: The database system stores all the necessary data (both historical and forecasted) for analysis. This deals with the functions related to data storage, retrieval, and management to facilitate smooth analysis and reporting. This needs to be correctly setup so that the predictive model can accurately use the data to to make predictions.
   
-6. **Input ISS Data**:
+7. **Input ISS Data**:
     - **Actor**: System Admin
     - **Description**: The System Admin is responsible for importing new data into the system. This includes new ISS data or updated records that need to be analyzed. The input can be either manual or automated, depending on the infrastructure.
 
-7. **Refine Usage Rate Assumptions**:
+8. **Refine Usage Rate Assumptions**:
     - **Actor**: System Admin
     - **Description**: As data is produced, usage rates may need to be improved or modified in order to ensure data thresholds are accounted for. 
 

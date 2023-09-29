@@ -13,6 +13,13 @@ The project's mission is to evaluate and provide valuable insights and predictio
 ## 4. UML Use Case Diagram: 
 
 ## 5. Key use-cases: 
+**Actors:**
+* Client - 
+* Data Analyst - 
+* Predictive Modeling - 
+* Database - 
+* Email Provider - 
+
 1. **Evaluate Historical Consumable Usage**:
     - **Actor**: Data Analysts, Database
     - **Description**: Analyze data stored in the database to assess past consumption rates. This provides insights into how consumables have been used historically on the ISS, offering a foundation for predictive modeling and further analysis.

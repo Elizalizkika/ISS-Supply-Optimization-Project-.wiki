@@ -37,6 +37,10 @@ The project's mission is to evaluate and provide valuable insights and predictio
     - **Actor**: System Admin
     - **Description**: The System Admin is responsible for importing new data into the system. This includes new ISS data or updated records that need to be analyzed. The input can be either manual or automated, depending on the infrastructure.
 
+7. **Refine Usage Rate Assumptions**:
+    - **Actor**: System Admin
+    - **Description**: As data is produced, usage rates may need to be improved or modified in order to ensure data thresholds are accounted for. 
+
 ## 6. Sequence Diagrams: 
 
 ## 7. Architecture:

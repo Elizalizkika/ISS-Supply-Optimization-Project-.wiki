@@ -14,7 +14,7 @@ The project's mission is to evaluate and provide valuable insights and predictio
 
 ## 5. Key use-cases: 
 **Actors:**
-* Client - 
+* Client - Users of the program. In charge of inputting information as well as validating and cleansing data for use.
 
 * Data Analyst - Individual or algorithm that will be used in interpreting, processing, and analyzing data. They will be used to ensure the data is usable for processing. The data will be used by the predictive modeling algorithm. 
 

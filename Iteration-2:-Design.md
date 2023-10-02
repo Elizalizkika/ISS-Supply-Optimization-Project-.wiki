@@ -24,6 +24,8 @@ The project's mission is to evaluate and provide valuable insights and predictio
 
 * Email Provider - Will be used to securely login into the system, ensuring no unauthorized use of data.
 
+***
+
 1. **Evaluate Historical Consumable Usage**:
     - **Actor(s)**: Data Analysts, Database
     - **Description**: Analyze data stored in the database to assess past consumption rates. This provides insights into how consumables have been used historically on the ISS, offering a foundation for predictive modeling and further analysis.

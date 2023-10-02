@@ -52,11 +52,19 @@ The project's mission is to evaluate and provide valuable insights and predictio
   
 7. **Input ISS Data**:
     - **Actor(s)**: Client
-    - **Description**: The System Admin is responsible for importing new data into the system. This includes new ISS data or updated records that need to be analyzed. This can include new data about updates in flight plans, consumable usage, changes in crew count, or any other relevant parameter.
+    - **Description**: The Client is responsible for importing new data into the system. This includes new ISS data or updated records that need to be analyzed. This can include new data about updates in flight plans, consumable usage, changes in crew count, or any other relevant parameter.
 
 8. **Refine Usage Rate Assumptions**:
-    - **Actor(s)**: System Admin
+    - **Actor(s)**: Client
     - **Description**: As data is produced, usage rates may need to be improved or modified in order to ensure data thresholds are accounted for. This ensures the predictive model remain accurate and relevant to current and future scenario.
+
+9. **Ensure Data Security and Privacy**:
+    - **Actor(s)**: Database, Client
+    - **Description**: The data contains sensitive information that needs to be securely stored. Security is important part of the system and is at the forefront when creating the software. Regular security checks, backups, and audits should be performed to maintain data integrity and confidentiality.
+
+10. **Evaluate and Refine Predictive Model Performance**:
+    - **Actor(s)**: Predictive Modeling, Data Analysts
+    - **Description**: As more conditions change or data becomes available, the performance of the predictive model needs to be evaluated. Refinements need to be made to ensure models accuracy and relevance. This needs to be an ongoing process that ensures the model stays robust and reliable.
 
 ## 6. Sequence Diagrams: 
 

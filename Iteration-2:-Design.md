@@ -15,10 +15,14 @@ The project's mission is to evaluate and provide valuable insights and predictio
 ## 5. Key use-cases: 
 **Actors:**
 * Client - 
-* Data Analyst - 
-* Predictive Modeling - 
-* Database - 
-* Email Provider - 
+
+* Data Analyst - Individual or algorithm that will be used in interpreting, processing, and analyzing data. They will be used to ensure the data is usable for processing. The data will be used by the predictive modeling algorithm. 
+
+* Predictive Modeling - This algorithmic model will use past and previous data from the database to forecast predictions about future consumable usage and potential supply threshold violations.
+
+* Database - System used to store and manage both historical and forecasted data. This will ensure data is in a central area where it can be used for analysis and reporting. Will be used by the predictive model.
+
+* Email Provider - Will be used to securely login into the system, ensuring no unauthorized use of data.
 
 1. **Evaluate Historical Consumable Usage**:
     - **Actor(s)**: Data Analysts, Database

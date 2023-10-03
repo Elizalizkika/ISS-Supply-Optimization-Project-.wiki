@@ -67,12 +67,54 @@ The project's mission is to evaluate and provide valuable insights and predictio
     - **Description**: As more conditions change or data becomes available, the performance of the predictive model needs to be evaluated. Refinements need to be made to ensure models accuracy and relevance. This needs to be an ongoing process that ensures the model stays robust and reliable.
 
 ## 6. Sequence Diagrams: 
+1. The sequence diagram for the use-case “Evaluate Historical Consumable Usage”:
+
+
+2. The sequence diagram for the use-case “Ensure Data is Readable”:
+
+
+3. The sequence diagram for the use-case “Predict Future Consumable Needs”:
+
+
+4. The Sequence Diagram for "Identify Logistics Challenges":
+
+
+5. The sequence diagram for the use-case “Identify Potential Violations of Supply Thresholds”:
+
+
+6. The sequence diagram for the use-case “Store Information for Processing”:
+
+
+7. The sequence diagram for the use-case “Input ISS Data”:
+
+
+8. The Sequence Diagram for "Refine Usage Rate Assumptions"
+
+
+9. The Sequence Diagram for "Ensure Data Security and Privacy"
+
+
 
 ## 7. Architecture:
 
 ## 8. UML Class diagram(s):
 
 ## 9. Initial Code
-Please add a sentence or two to the wiki under this heading describing your initial implementation.
+
+
+1. The initial implementation in Python involves the creation of four main classes: Database, PredictiveModeling, UserInterface, and ExternalSystem, each representing a core component of the system. 
+
+2. The Database class focuses on importing and storing data, PredictiveModeling on generating forecasts using specified algorithms, UserInterface on displaying data, and ExternalSystem on retrieving ISS data. 
+
+3. Each class is equipped with methods to perform their respective functionalities, serving as a foundational structure for further development and refinement to meet the specific needs and interactions of the system components.
+
 
 ## 10. Project Timeline:
+Timeline Breakdown:
+* Initial Code: Define & Test Components (1 week)
+* Sequence Diagrams: Refine & Validate Diagrams (1 week)
+* Architectural Diagrams: Develop & Validate Diagrams (1 week)
+* UML Class Diagrams: Refine & Validate Diagrams (1 week)
+* Implementation: Implement & Integrate Components (4 weeks)
+* Testing and Validation: Conduct Tests & Address Issues (1 week)
+* Final Review: Review & Adjustments (1 week)

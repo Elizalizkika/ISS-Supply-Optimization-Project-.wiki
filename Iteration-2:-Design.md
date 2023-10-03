@@ -73,7 +73,7 @@ The project's mission is to evaluate and provide valuable insights and predictio
 ***
 
 2. The sequence diagram for the use-case “Ensure Data is Readable”:
-<img width="550" alt="image3" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/323bb24f-781a-4897-89bb-9df0a0cee271">
+<img width="570" alt="image4" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/9484137b-cf16-4e0e-b175-10780981f5f8">
 
 ***
 

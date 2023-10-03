@@ -14,25 +14,25 @@ The project's mission is to evaluate and provide valuable insights and predictio
     - Configurable user roles and permissions.
 
 2. **Data Import and Integration:**
-    - Support for common data formats (e.g., SQL, Excel).
-    - Data preprocessing tools for missing values, format inconsistencies, etc.
+    - Support for common data formats
+    - Data preprocessing tools for missing values, format inconsistencies, etc
 
 3. **Data Exploration and Visualization:**
-    - Support for visualization of historical trends, patterns, and correlations.
-    - Customizable dashboard for data analysts.
+    - Support for visualization of historical trends, patterns, and correlations
+    - Customizable dashboard for data analysts
 
 4. **Predictive Modeling:**
-    - Predict future consumable needs based on historical data.
-    - Identify potential supply threshold violations.
-    - Forecast logistical challenges and impacts.
+    - Predict future consumable needs based on historical data
+    - Identify potential supply threshold violations
+    - Forecast logistical challenges and impacts
     
 5. **Data Validation and Clean-Up:**
-    - Tools to ensure data is readable and usable.
-    - Check for missing values, incorrect formats, and other anomalies.
+    - Tools to ensure data is readable and usable
+    - Check for missing values, incorrect formats, and other anomalies
 
 6. **Refine Usage Rate Assumptions:** 
-    - Interactive tools for the client to modify usage rate assumptions.
-    - Feedback mechanism for the predictive model to incorporate refined assumptions.
+    - Interactive tools for the client to modify usage rate assumptions
+    - Feedback mechanism for the predictive model to incorporate refined assumptions
 
 
 ## 4. UML Use Case Diagram: 

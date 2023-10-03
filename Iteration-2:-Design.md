@@ -70,51 +70,50 @@ The project's mission is to evaluate and provide valuable insights and predictio
 1. The sequence diagram for the use-case “Evaluate Historical Consumable Usage”:
 <img width="578" alt="image16" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/421dc8d5-01fb-4ea3-b4b4-a3e0f4e5be4a">
 
-
+***
 
 2. The sequence diagram for the use-case “Ensure Data is Readable”:
 <img width="550" alt="image3" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/323bb24f-781a-4897-89bb-9df0a0cee271">
 
-
+***
 
 3. The sequence diagram for the use-case “Predict Future Consumable Needs”:
 <img width="574" alt="image12" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/cde8f744-da9d-496b-aeac-9d18095e7c32">
 
-
+***
 
 4. The Sequence Diagram for "Identify Logistics Challenges":
 <img width="575" alt="image7" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/078b22b8-58dd-4b1c-bbd9-60a6b75a7a3e">
 
-
+***
 
 5. The sequence diagram for the use-case “Identify Potential Violations of Supply Thresholds”:
 <img width="577" alt="image13" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/a7b6c857-4947-4d45-a933-c7faa62dbf03">
 
-
+***
 
 6. The sequence diagram for the use-case “Store Information for Processing”:
 <img width="526" alt="image9" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/b717cbec-6b17-4723-945b-bdbf464ad569">
 
-
+***
 
 7. The sequence diagram for the use-case “Input ISS Data”:
 <img width="466" alt="image6" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/40dee83d-9e2f-405a-a207-9b63d260d983">
 
-
+***
 
 8. The Sequence Diagram for "Refine Usage Rate Assumptions"
 <img width="579" alt="image5" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/6712abf1-3083-4757-9a4e-a05c654bf476">
 
-
+***
 
 9. The Sequence Diagram for "Ensure Data Security and Privacy"
 <img width="570" alt="image18" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/ccb4fc51-e787-466c-99bb-fa00df1c9688">
 
-
+***
 
 10. The Sequence Diagram for "Evaluate and Refine Predictive Model Performance"
 <img width="574" alt="image17" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/6d8fb025-c63b-4ee3-9a00-8bf03f2db404">
-
 
 
 ## 7. Architecture:
@@ -122,7 +121,6 @@ The project's mission is to evaluate and provide valuable insights and predictio
 
 ## 8. UML Class diagram(s):
 <img width="650" alt="image1" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/babe5e6a-fdc1-4763-b536-4905fe67d600">
-
 
 ## 9. Initial Code
 ![image19](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/8b3e9983-6830-40ff-a43f-9e21f1582d12)

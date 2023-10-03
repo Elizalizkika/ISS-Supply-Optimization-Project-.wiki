@@ -11,6 +11,7 @@ The project's mission is to evaluate and provide valuable insights and predictio
 ## 3. Feature List: 
 
 ## 4. UML Use Case Diagram: 
+![UML Updated drawio](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/052d30fc-515a-4d95-85e8-e5f3761d5b08)
 
 ## 5. Key use-cases: 
 **Actors:**

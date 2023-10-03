@@ -9,6 +9,31 @@
 The project's mission is to evaluate and provide valuable insights and predictions regarding consumable usage rates, resupply logistics constraints, and the accuracy of previous projections. These insights will be based on various factors, including the ISS vehicle traffic schedule, crew complement, minimum supply thresholds, and historical supply actuals. The ultimate goal is to enhance the efficiency and effectiveness of supply management for the International Space Station (ISS) by leveraging data-driven analysis and predictive modeling.
 
 ## 3. Feature List: 
+1. **User Authentication and Permissions:** 
+    - Secure login mechanism.
+    - Configurable user roles and permissions.
+
+2. **Data Import and Integration:**
+    - Support for common data formats (e.g., SQL, Excel).
+    - Data preprocessing tools for missing values, format inconsistencies, etc.
+
+3. **Data Exploration and Visualization:**
+    - Support for visualization of historical trends, patterns, and correlations.
+    - Customizable dashboard for data analysts.
+
+4. **Predictive Modeling:**
+    - Predict future consumable needs based on historical data.
+    - Identify potential supply threshold violations.
+    - Forecast logistical challenges and impacts.
+    
+5. **Data Validation and Clean-Up:**
+    - Tools to ensure data is readable and usable.
+    - Check for missing values, incorrect formats, and other anomalies.
+
+6. **Refine Usage Rate Assumptions:** 
+    - Interactive tools for the client to modify usage rate assumptions.
+    - Feedback mechanism for the predictive model to incorporate refined assumptions.
+
 
 ## 4. UML Use Case Diagram: 
 ![UML Updated drawio](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/052d30fc-515a-4d95-85e8-e5f3761d5b08)

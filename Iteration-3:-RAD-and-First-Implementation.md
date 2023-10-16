@@ -66,7 +66,19 @@ Seamless integration with other systems and platforms
 Cloud-based deployment for easy access
 
 ### **h. Legal**
-Compliance with data protection regulations
+**Ensure Secure and Confidential Data Handling:**
+
+* The system must prioritize maintaining user confidentiality, protecting individual and proprietary data from unauthorized access and breaches.
+
+**Software and Licensing Compliance:** 
+
+* Only utilize modules that are licensed under "non-reciprocal" licenses or open-source licensing (e.g., BSD License) to avoid potential legal entanglements.
+
+**Ownership and Intellectual Property:**
+
+* Any tools, graphics, codes, or assets developed for this project should remain as our own intellectual property or be properly licensed for usage.
+
+
 ***
 
 ## iv. System models

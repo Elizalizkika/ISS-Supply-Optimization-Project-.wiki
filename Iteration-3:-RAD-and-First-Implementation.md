@@ -130,24 +130,33 @@ Refining Predictive Model Sequence:
 
 # First Implementation
 1. Data Processing Subsystem:
-This subsystem will handle the ingestion, validation, and preprocessing of data.
+
+    This subsystem will handle the ingestion, validation, and preprocessing of data.
 
 <img width="573" alt="image27" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/6f329141-68c3-46cd-adbc-8cb92c466ef9">
 
+***
 
 2. Predictive Analysis Subsystem:
-This subsystem will contain algorithms and models for predictive analysis based on the data provided.
+
+    This subsystem will contain algorithms and models for predictive analysis based on the data provided.
 
 <img width="519" alt="image15" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/30a9728c-4af5-4902-a355-5bfcb73a4466">
 
+***
 
 3. Security Subsystem:
-This subsystem will ensure that data is stored, processed, and transmitted securely.
+
+    This subsystem will ensure that data is stored, processed, and transmitted securely.
 
 <img width="536" alt="image26" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/c76452c0-8640-427c-90b4-5d1051696859">
 
 
+***
+
+
 4. User Interface Subsystem:
-This subsystem will manage the user interface components.
+
+    This subsystem will manage the user interface components.
 
 <img width="522" alt="image14" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/282e202a-e5d5-4ab2-b1a0-3756ff3da310">

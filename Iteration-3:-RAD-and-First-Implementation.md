@@ -45,7 +45,7 @@ The proposed system will build upon the foundation established in Iteration 2, w
 ## iii. Non functional requirements
 
 ### **a. Usability**
-Usability: Intuitive user interfaces and dashboards
+Intuitive user interfaces and dashboards
 
 ### **b. Reliability**
 Robust data backup and recovery mechanisms

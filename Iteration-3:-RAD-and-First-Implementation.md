@@ -177,5 +177,3 @@ Refining Predictive Model Sequence:
     This subsystem will manage the user interface components.
 
 <img width="522" alt="image14" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/282e202a-e5d5-4ab2-b1a0-3756ff3da310">
-
-***

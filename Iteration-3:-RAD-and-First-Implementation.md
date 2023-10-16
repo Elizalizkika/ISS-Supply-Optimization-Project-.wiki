@@ -1,34 +1,42 @@
 # 1. Introduction
 
 ## i. Purpose of the system
+The system aims to manage and optimize the supply chain processes, ensuring efficient logistics, data security, and predictive analytics for future consumable needs.
 
 ## ii. Scope of the system
+The system covers data input, storage, analysis, and predictive modeling. It also ensures data security and privacy while identifying potential supply threshold violations.
 
 ## iii. Objectives and success criteria of the project
+The primary objective is to enhance supply chain efficiency, ensure data security, and provide accurate predictive analytics. Success will be measured by the system's accuracy, user satisfaction, and security metrics.
 
 ## iv. Definitions, acronyms, and abbreviations
+ISS: Inventory Supply System
 
 ## v. References
+References include the documentation from Iteration 1 and 2
 
 ## vi. Overview
-
+The system is an evolution of the previous iterations, with enhanced features and functionalities based on user feedback and system evaluations.
 
 ***
 
 
 # 2. Current system
-
+The current system, as detailed in Iteration 2, focuses on data input, storage, and initial predictive modeling. It has sequence diagrams detailing processes like "Ensure Data is Readable" and "Predict Future Consumable Needs."
 
 
 ***
 
 # 3. Proposed system
 ## i. Overview
-
+The proposed system will build upon the foundation established in Iteration 2, with refinements in predictive modeling, enhanced data security measures, and improved user interfaces.
 
 ***
 
 ## ii. Functional requirements
+* Enhanced data input mechanisms
+* Advanced predictive modeling algorithms
+* User-friendly dashboards and reports
 
 
 ***
@@ -36,41 +44,102 @@
 ## iii. Non functional requirements
 
 ### **a. Usability**
-
+Usability: Intuitive user interfaces and dashboards
 ### **b. Reliability**
-
+Robust data backup and recovery mechanisms
 ### **c. Performance**
-
+Quick response times and efficient data processing
 ### **d. Supportability**
-
+Comprehensive documentation and user support
 ### **e. Implementation**
-
+Modular design for easy updates and scalability
 ### **f. Interface**
-
+Seamless integration with other systems and platforms
 ### **g. Packaging**
-
+Cloud-based deployment for easy access
 ### **h. Legal**
-
+Compliance with data protection regulations
 ***
 
 ## iv. System models
 
 ### a. Scenarios
+* Data Input Scenario: A user inputs ISS data into the system. The system validates the data, ensures its readability, and stores it securely for processing.
+* Predictive Analysis Scenario: The system evaluates and refines its predictive model performance based on historical data and user inputs. It then predicts future consumable needs and identifies potential violations of supply thresholds.
+* Logistics Challenge Scenario: The system identifies logistics challenges by analyzing data patterns, supply thresholds, and external factors. It then provides recommendations to address these challenges.
 
 ### b. Use case model
+* Ensure Data is Readable: Validates and processes user input to ensure data consistency and accuracy.
+* Predict Future Consumable Needs: Uses predictive modeling to forecast future needs based on historical data and trends.
+* Identify Potential Violations of Supply Thresholds: Monitors supply levels and sends alerts or recommendations when thresholds are approached or breached.
+* Store Information for Processing: Securely stores data in an encrypted format, ensuring data security and privacy.
+* Input ISS Data: Allows users to input data related to inventory and supply chain processes.
+* Identify Logistics Challenges: Analyzes data to pinpoint potential logistics issues and provides solutions or recommendations.
+
 
 ### c. Object model
+<img width="831" alt="image29" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/84eef33c-2559-482c-b0d7-76750965109b">
+
 
 ### d. Dynamic model
+Data Input Sequence:
+
+<img width="774" alt="image25" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/93609f16-82ce-464a-96ab-83ece428b2d4">
+
+
+
+Predictive Analysis Sequence:
+
+<img width="674" alt="image11" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/5f7d4213-bc63-465d-8bec-577af13b33c4">
+
+
+
+Logistics Challenge Sequence:
+
+<img width="695" alt="image6" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/908cecd6-4821-4dca-ae87-4513fc2d0e34">
+
+
+
+Data Security Sequence:
+
+<img width="664" alt="image13" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/e41d5935-5596-4410-8b29-20a647cb8f9b">
+
+
+
+Refining Predictive Model Sequence:
+
+<img width="707" alt="image24" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/adc05f3c-cac6-4278-aa83-f39f64b7995d">
+
+
 
 ### e. User interface—navigational paths and screen mock-ups
+* Navigational Paths: User-friendly menus and dashboards that guide users through the system's features and functionalities.
+* Screen Mock-ups: Visual representations of the system's user interfaces, detailing layout, design, and user interaction points.
 
 ***
 
 
 # 4. Glossary
+* Use Case Model: A type of behavioral diagram in the Unified Modeling Language (UML) that represents the goals of system/actor interactions.
+* Object Model: A representation of the objects and classes within a system and their relationships.
+* Dynamic Model: A representation of the dynamic behavior of a system over time, often visualized using sequence diagrams, state diagrams, etc.
+* UML (Unified Modeling Language): A standardized modeling language used in software engineering for visualizing, specifying, constructing, and documenting the artifacts of a software system.
 
 
 ***
 
 # First Implementation
+1. Data Processing Subsystem:
+This subsystem will handle the ingestion, validation, and preprocessing of data.
+
+
+2. Predictive Analysis Subsystem:
+This subsystem will contain algorithms and models for predictive analysis based on the data provided.
+
+
+3. Security Subsystem:
+This subsystem will ensure that data is stored, processed, and transmitted securely.
+
+
+4. User Interface Subsystem:
+This subsystem will manage the user interface components.

@@ -47,18 +47,25 @@ The proposed system will build upon the foundation established in Iteration 2, w
 
 ### **a. Usability**
 Usability: Intuitive user interfaces and dashboards
+
 ### **b. Reliability**
 Robust data backup and recovery mechanisms
+
 ### **c. Performance**
 Quick response times and efficient data processing
+
 ### **d. Supportability**
 Comprehensive documentation and user support
+
 ### **e. Implementation**
 Modular design for easy updates and scalability
+
 ### **f. Interface**
 Seamless integration with other systems and platforms
+
 ### **g. Packaging**
 Cloud-based deployment for easy access
+
 ### **h. Legal**
 Compliance with data protection regulations
 ***
@@ -82,11 +89,15 @@ Compliance with data protection regulations
 ### c. Object model
 <img width="831" alt="image29" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/84eef33c-2559-482c-b0d7-76750965109b">
 
+***
+
 
 ### d. Dynamic model
 Data Input Sequence:
 
 <img width="774" alt="image25" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/93609f16-82ce-464a-96ab-83ece428b2d4">
+
+***
 
 
 
@@ -94,17 +105,22 @@ Predictive Analysis Sequence:
 
 <img width="674" alt="image11" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/5f7d4213-bc63-465d-8bec-577af13b33c4">
 
+***
 
 
 Logistics Challenge Sequence:
 
 <img width="695" alt="image6" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/908cecd6-4821-4dca-ae87-4513fc2d0e34">
 
+***
+
 
 
 Data Security Sequence:
 
 <img width="664" alt="image13" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/e41d5935-5596-4410-8b29-20a647cb8f9b">
+
+***
 
 
 
@@ -162,3 +178,5 @@ Refining Predictive Model Sequence:
     This subsystem will manage the user interface components.
 
 <img width="522" alt="image14" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/282e202a-e5d5-4ab2-b1a0-3756ff3da310">
+
+***

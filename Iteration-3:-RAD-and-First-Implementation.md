@@ -14,7 +14,7 @@ The primary objective is to enhance supply chain efficiency, ensure data securit
 ISS: Inventory Supply System
 
 ## v. References
-References include the documentation from Iteration 1 and 2
+My SQL for Database: https://dev.mysql.com/doc/refman/8.0/en/database-use.html
 
 ## vi. Overview
 The system is an evolution of the previous iterations, with enhanced features and functionalities based on user feedback and system evaluations.

@@ -1,5 +1,7 @@
 # 1. Introduction
 
+***
+
 ## i. Purpose of the system
 The system aims to manage and optimize the supply chain processes, ensuring efficient logistics, data security, and predictive analytics for future consumable needs.
 

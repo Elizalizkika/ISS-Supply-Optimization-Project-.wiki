@@ -45,16 +45,23 @@ The proposed system will build upon the foundation established in Iteration 2, w
 ## iii. Non functional requirements
 
 ### **a. Usability**
-Intuitive user interfaces and dashboards
+Intuitive user interfaces and dashboards.
+* The system will prioritize a user-centric design approach, ensuring that both novice and experienced users can navigate and utilize the platform with ease.
+* Using a cloud-based infrastructure will allow for compatibility on both desktop and mobile devices.
 
 ### **b. Reliability**
-Robust data backup and recovery mechanisms
+Robust data backup and recovery mechanisms.
+
+* Data will need to be backed up at regular intervals (e.g., daily, weekly).
+* Have a recovery mechanism that will have the capability to to recover data from any point in time within a given retention period.
 
 ### **c. Performance**
-Quick response times and efficient data processing
+Quick response times and efficient data processing.
+* Efficient algorithms and optimization techniques to handle large data sets.
 
 ### **d. Supportability**
-Comprehensive documentation and user support
+Comprehensive documentation and user support.
+
 
 ### **e. Implementation**
 Modular design for easy updates and scalability. 

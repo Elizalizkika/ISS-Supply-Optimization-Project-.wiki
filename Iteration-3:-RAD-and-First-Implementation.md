@@ -99,7 +99,7 @@ Seamless integration with other systems and platforms
 ## iv. System models
 
 ### a. Scenarios
-![Scenario drawio](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/91582838/ce889fd6-02d5-4cce-8003-57a2296551eb)
+![Scenario drawio](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/91582838/a8053773-c41c-42e1-a9a7-ba61a1a60710)
 
 * Data Input Scenario: A user inputs ISS data into the system. The system validates the data, ensures its readability, and stores it securely for processing.
 * Predictive Analysis Scenario: The system evaluates and refines its predictive model performance based on historical data and user inputs. It then predicts future consumable needs and identifies potential violations of supply thresholds.

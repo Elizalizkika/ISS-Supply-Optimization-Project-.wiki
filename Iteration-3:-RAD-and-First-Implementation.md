@@ -12,6 +12,28 @@ The primary objective is to enhance supply chain efficiency, ensure data securit
 
 ## iv. Definitions, acronyms, and abbreviations
 ISS: Inventory Supply System
+RS: Russian
+US: United States (NASA Side of ISS)
+USOS: US Orbital Segment
+O2: Oxygen
+N2: Nitrogen
+USOS O2 (kg): Indicates USOS O2 supply on ISS at the time of the report
+RS O2 (kg): Indicates RS O2 supply on ISS at the time of the report
+US N2 (kg): Indicates USOS N2 supply on ISS at the time of the report
+RS N2 (kg): Indicates RS N2 supply on ISS at the time of the report
+Adjusted O2 (kg): Indicates USOS O2 supply on ISS at the time of the report
+Adjusted N2 (kg): Indicates USOS O2 supply on ISS at the time of the report
+Resupply O2 (kg): Indicates O2 that is resupplied by a visiting cargo vehicle
+Resupply N2 (kg): Indicates N2 that is resupplied by a visiting cargo vehicle
+Resupply Air (kg): Indicates 80/20 N2/O2 mix air that is resupplied by a visiting cargo vehicle
+
+tank_category	tank_capacity	units
+NORS O2 Tank	84	        lbs
+NORS N2 Tank	63	        lbs
+COTS Air Tank	7.4	        lbs
+
+
+
 
 ## v. References
 My SQL for Database: https://dev.mysql.com/doc/refman/8.0/en/database-use.html

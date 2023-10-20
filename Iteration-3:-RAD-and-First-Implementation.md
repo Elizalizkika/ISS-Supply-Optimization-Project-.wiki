@@ -27,8 +27,9 @@ The primary objective is to enhance supply chain efficiency, ensure data securit
 * Resupply N2 (kg): Indicates N2 that is resupplied by a visiting cargo vehicle
 * Resupply Air (kg): Indicates 80/20 N2/O2 mix air that is resupplied by a visiting cargo vehicle
 
+![EditSave_2023_10_20_17_59_13](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/11033c33-e0f4-4f36-8a5c-a05917fb021f)
 
-
+![EditSave_2023_10_20_18_03_09](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/93fd18dd-5057-46d1-aae0-b7d6ea596a5c)
 
 
 ## v. References

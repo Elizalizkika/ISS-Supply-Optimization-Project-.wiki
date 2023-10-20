@@ -132,9 +132,19 @@ Seamless integration with other systems and platforms
 * Input ISS Data: Allows users to input data related to inventory and supply chain processes.
 * Identify Logistics Challenges: Analyzes data to pinpoint potential logistics issues and provides solutions or recommendations.
 
+INSERT HERE!!
+
 
 ### c. Object model
 <img width="831" alt="image29" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/84eef33c-2559-482c-b0d7-76750965109b">
+
+
+### Database Diagram
+![Database Diagram drawio](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/adb2966a-d374-4d24-80bc-6faa11b677af)
+
+
+
+
 
 ***
 

@@ -148,13 +148,6 @@ Seamless integration with other systems and platforms
 ### d. Database Diagram
 ![Database Diagram drawio](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/adb2966a-d374-4d24-80bc-6faa11b677af)
 
-![image23](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/38be9f10-3a79-46ef-845c-6115721b76e6)
-
-![image16](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/c3bac1cc-3fb8-49ef-acf7-5471a4223e8b)
-
-![image11](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/58df96a3-f3ae-48a5-a99b-6f52d40797c6)
-
-![image25](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/eeff58e4-b83a-48b4-938d-abfd8800b220)
 
 
 ***
@@ -171,7 +164,13 @@ Seamless integration with other systems and platforms
 ![image](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/77660057/03d83046-e673-4ea9-8412-d8d475ceb804)
 
 
+![image23](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/38be9f10-3a79-46ef-845c-6115721b76e6)
 
+![image16](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/c3bac1cc-3fb8-49ef-acf7-5471a4223e8b)
+
+![image11](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/58df96a3-f3ae-48a5-a99b-6f52d40797c6)
+
+![image25](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/eeff58e4-b83a-48b4-938d-abfd8800b220)
 
 
 

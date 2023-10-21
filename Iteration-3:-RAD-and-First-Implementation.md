@@ -156,40 +156,8 @@ Seamless integration with other systems and platforms
 
 
 ### e. Dynamic model
-Data Input Sequence:
+<img width="703" alt="image10" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/40663473-53be-4f57-8a02-c74c898ed559">
 
-<img width="774" alt="image25" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/93609f16-82ce-464a-96ab-83ece428b2d4">
-
-***
-
-
-
-Predictive Analysis Sequence:
-
-<img width="674" alt="image11" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/5f7d4213-bc63-465d-8bec-577af13b33c4">
-
-***
-
-
-Logistics Challenge Sequence:
-
-<img width="695" alt="image6" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/908cecd6-4821-4dca-ae87-4513fc2d0e34">
-
-***
-
-
-
-Data Security Sequence:
-
-<img width="664" alt="image13" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/e41d5935-5596-4410-8b29-20a647cb8f9b">
-
-***
-
-
-
-Refining Predictive Model Sequence:
-
-<img width="707" alt="image24" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/adc05f3c-cac6-4278-aa83-f39f64b7995d">
 
 
 

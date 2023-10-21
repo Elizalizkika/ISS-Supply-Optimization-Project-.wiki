@@ -1,3 +1,8 @@
+# Team Information:
+**Team Name:** To The Moon!
+
+**Team Members:** Sundarith Heng, Chaeyeon Seo, Elizabeth Robles, Seunghyun Cho, Luis Arreola
+
 # 1. Introduction
 
 

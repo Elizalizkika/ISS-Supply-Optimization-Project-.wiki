@@ -140,7 +140,7 @@ Seamless integration with other systems and platforms
 <img width="831" alt="image29" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/84eef33c-2559-482c-b0d7-76750965109b">
 
 
-### Database Diagram
+### d. Database Diagram
 ![Database Diagram drawio](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/adb2966a-d374-4d24-80bc-6faa11b677af)
 
 
@@ -150,7 +150,7 @@ Seamless integration with other systems and platforms
 ***
 
 
-### d. Dynamic model
+### e. Dynamic model
 Data Input Sequence:
 
 <img width="774" alt="image25" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/93609f16-82ce-464a-96ab-83ece428b2d4">
@@ -188,7 +188,7 @@ Refining Predictive Model Sequence:
 
 
 
-### e. User interface—navigational paths and screen mock-ups
+### f. User interface—navigational paths and screen mock-ups
 * Navigational Paths: User-friendly menus and dashboards that guide users through the system's features and functionalities.
 * Screen Mock-ups: Visual representations of the system's user interfaces, detailing layout, design, and user interaction points.
 

@@ -194,8 +194,8 @@ Refining Predictive Model Sequence:
 
 
 ### f. User interface—navigational paths and screen mock-ups
-* Navigational Paths: User-friendly menus and dashboards that guide users through the system's features and functionalities.
-* Screen Mock-ups: Visual representations of the system's user interfaces, detailing layout, design, and user interaction points.
+
+![image](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/77660057/03d83046-e673-4ea9-8412-d8d475ceb804)
 
 ***
 

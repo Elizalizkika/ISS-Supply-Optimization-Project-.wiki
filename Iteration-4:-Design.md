@@ -1,5 +1,10 @@
 # Introduction
 
+## Team Information:
+**Team Name:** To The Moon!
+
+**Team Members:** Sundarith Heng, Chaeyeon Seo, Elizabeth Robles, Seunghyun Cho, Luis Arreola
+
 ## i. Purpose of the system
 The purpose of the system is to provide the users with a comprehensive tool for historical data analysis and predictive supply management. Users can compare historical data trends with threshold values gaining insights for informed decision making. The application will employ advanced algorithms to determine when supplies reach critical levels enabling resource optimization.
 

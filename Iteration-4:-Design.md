@@ -10,24 +10,42 @@ The primary design goals for our system is to enhance its capabilities and user 
 3. Provider Search: A feature that allows users to search for providers or resources within the system, ensuring quick access to essential services.
 
 ## iii. Definitions, acronyms, and abbreviations
-1.Predictive Analysis (PA): A statistical technique used to identify patterns in historical data to forecast future outcomes.
-2.Logistics Challenges (LC): Issues or obstacles related to the management of the flow of resources, such as supply chain disruptions or inventory shortages.
-3.Data Security (DS): Measures and protocols implemented to protect data from unauthorized access, breaches, or theft.
-4.Refined Predictive Models (RPM): Advanced and optimized algorithms used to improve the accuracy of predictions based on input data.
+1. Predictive Analysis (PA): A statistical technique used to identify patterns in historical data to forecast future outcomes.
+
+2. Logistics Challenges (LC): Issues or obstacles related to the management of the flow of resources, such as supply chain disruptions or inventory shortages.
+
+3. Data Security (DS): Measures and protocols implemented to protect data from unauthorized access, breaches, or theft.
+
+4. Refined Predictive Models (RPM): Advanced and optimized algorithms used to improve the accuracy of predictions based on input data
+
 5. ISS: Inventory Supply System
+
 6. RS: Russian
+
 7. US: United States (NASA Side of ISS)
+
 8. USOS: US Orbital Segment
+
 9. O2: Oxygen
+
 10. N2: Nitrogen
+
 11. USOS O2 (kg): Indicates USOS O2 supply on ISS at the time of the report
+
 12. RS O2 (kg): Indicates RS O2 supply on ISS at the time of the report
+
 13. US N2 (kg): Indicates USOS N2 supply on ISS at the time of the report
+
 14. RS N2 (kg): Indicates RS N2 supply on ISS at the time of the report
+
 15. Adjusted O2 (kg): Indicates USOS O2 supply on ISS at the time of the report
+
 16. Adjusted N2 (kg): Indicates USOS O2 supply on ISS at the time of the report
+
 17. Resupply O2 (kg): Indicates O2 that is resupplied by a visiting cargo vehicle
+
 18. Resupply N2 (kg): Indicates N2 that is resupplied by a visiting cargo vehicle
+
 19. Resupply Air (kg): Indicates 80/20 N2/O2 mix air that is resupplied by a visiting cargo vehicle
 
 

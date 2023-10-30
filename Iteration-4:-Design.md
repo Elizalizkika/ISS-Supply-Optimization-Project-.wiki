@@ -183,3 +183,5 @@ The System is architecturally designed to be robust, scalable, and modular. The 
 From now on, there is only a month left before the project ends. In a few weeks we have to combine what we’ve done so far. Communication is essential for that so sharing code is needed. This will be done through GitHub by committing codes.
 
 https://github.com/users/Elizalizkika/projects/2/views/1
+
+![image14](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/ee50467b-dc16-47a7-9012-609cdc3b229e)

@@ -77,6 +77,7 @@ The System is architecturally designed to be robust, scalable, and modular. The 
 4. Data Security Module: A dedicated module ensuring that all data transactions are encrypted and secure, prioritizing user privacy and data protection.
 
 ## ii. Subsystem decomposition
+![Subsystem decomposition drawio](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/1a2a20ab-111e-4763-b1fd-183b7aee2b78)
 
 
 ## iii. Hardware/software mapping

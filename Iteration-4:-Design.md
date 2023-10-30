@@ -164,6 +164,7 @@ The System is architecturally designed to be robust, scalable, and modular. The 
 
 
 # Subsystem services
+![UML Class Diagram drawio](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/317eecfd-0b9a-471a-885f-32add1d8cf8c)
 
 
 

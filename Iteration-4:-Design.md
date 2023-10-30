@@ -57,10 +57,23 @@ https://dev.mysql.com/doc/refman/8.0/en/database-use.html
 ## v. Overview
 The primary goal of this project is to develop a system that efficiently manages and analyzes data related to resource consumption, logistics challenges, and predictive modeling. The system aims to provide actionable insights, ensuring optimal resource allocation and addressing potential challenges proactively.
 
+# Current software architecture
+**_ Presentation Layer:** This layer will handle the user interface and user experience. It will be responsible for displaying data to the user and interpreting the user's commands.
+
+**_Business Logic Layer:** This is where the core processing of the system will occur. It will contain the logic for predictive analysis, logistics challenge identification, data security protocols, and refined predictive model evaluations.
+
+**_Data Access Layer:** This layer will manage the storage, retrieval, and update of data in the system. It will interact with the database and ensure data integrity and security.
+
+**_Database Layer:** A robust relational database system will store all the data related to resource consumption, logistics challenges, and predictive modeling.
+
+
 # Proposed software architecture
 ## i. Overview
+
 ## ii. Subsystem decomposition
+
 ## iii. Hardware/software mapping
+
 ## iv. Persistent data management
 ![Database Diagram drawio](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/d140b107-79e2-475f-a885-3ca99cefa5e1)
 

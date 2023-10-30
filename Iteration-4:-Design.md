@@ -180,4 +180,6 @@ The System is architecturally designed to be robust, scalable, and modular. The 
 
 
 # Appendix
-[Software Engineering Appendix](https://docs.google.com/spreadsheets/d/1uQ4yiNhAtltqpuXjieBqxY070FLNct2JiyWKS23UeHc/edit?usp=sharing)
+From now on, there is only a month left before the project ends. In a few weeks we have to combine what we’ve done so far. Communication is essential for that so sharing code is needed. This will be done through GitHub by committing codes.
+
+https://github.com/users/Elizalizkika/projects/2/views/1

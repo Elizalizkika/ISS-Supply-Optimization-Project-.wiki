@@ -88,6 +88,9 @@ The System is architecturally designed to be robust, scalable, and modular. The 
 
 
 ## v. Access control and security
+![ACM drawio](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/77660057/76346667-5b0f-4533-98dc-131f1e48db24)
+
+
 
 ## vi. Global software control
 **Centralized Error Handling:**

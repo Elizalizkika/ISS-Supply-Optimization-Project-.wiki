@@ -80,6 +80,8 @@ The System is architecturally designed to be robust, scalable, and modular. The 
 
 
 ## iii. Hardware/software mapping
+<img width="704" alt="image19" src="https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/63f47327-7804-4f7c-9a47-42a87cac6763">
+
 
 ## iv. Persistent data management
 ![Database Diagram drawio](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/d140b107-79e2-475f-a885-3ca99cefa5e1)
@@ -113,7 +115,47 @@ The System is architecturally designed to be robust, scalable, and modular. The 
 * This includes success messages, error alerts, and progress indicators.
 
 
-## vii. Boundary conditions
+## vii. Boundary Conditions
+### **Startup Boundary Conditions:**
+**System Initialization:**
+
+* Upon startup, the system will perform a self-check to ensure all modules and components are functioning correctly.
+* Necessary resources, such as memory and database connections, are allocated.
+
+**User Authentication:**
+* Before accessing core functionalities, users must be authenticated. The system will prompt for user credentials and verify them against the stored data.
+
+**Data Retrieval:**
+* The system will fetch the latest data from the database, ensuring users have up-to-date information right from startup.
+
+**Session Restoration:**
+* If a user had an active session during the last system use, the system would offer to restore the session, allowing users to pick up where they left off.
+
+### **Shutdown Boundary Conditions:**
+**Data Backup:**
+* Before shutting down, the system will back up all recent changes and transactions to the database, ensuring data integrity.
+
+**Resource Deallocation:**
+* All allocated resources, such as memory and database connections, are properly deallocated to prevent leaks.
+
+**User Notification:**
+* Users will be notified of the impending shutdown and given the option to save their work or delay the shutdown if they're in the middle of critical tasks.
+
+**Error Logging:**
+* Any errors or issues encountered during the system's operation will be logged, providing insights for future troubleshooting.
+
+### **Error Boundary Conditions:**
+**Error Detection:**
+* The system continuously monitors operations and will detect anomalies or errors in real-time.
+
+**User Notification:**
+* In the event of an error, users will be promptly notified with a descriptive error message, guiding them on potential corrective actions.
+
+**Recovery Mechanism:**
+* The system will attempt to recover from errors automatically, restoring it to a stable state. If auto-recovery isn't possible, users will be guided on manual recovery steps.
+
+**Error Logging:**
+* All errors, along with their metadata, will be logged for future analysis and troubleshooting.
 
 
 

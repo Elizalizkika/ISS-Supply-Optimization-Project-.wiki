@@ -164,14 +164,15 @@ The System is architecturally designed to be robust, scalable, and modular. The 
 
 
 # Glossary
+* Login: Before logging in, users are not allowed to see the data. There will be no information provided due to the security. Once logged in, they have access to the data and prediction program.
+* Create an account: The user needs to verify they have access to the data (for example, through company email)
+* Forgot account: The users have to verify themselves through trustable email that is stored in our database.
+* Menu: The menu subsystem allows the user access to the tab on the screen.
+* Input data: The data needs to be updated continuously for more accurate information. If there is the same data already entered, it will be discarded. If there is a difference between old data and new, it will be overwritten.
+* Data prediction model: This is the main system that Barrios wants us to do. When the user requests a data prediction, the program will be calculating the past data and the output (either in table and graphs) will be printed out on the screen.
 
 
 
 
-
-
-
-
-
-
-
+# Appendix
+[Software Engineering Appendix](https://docs.google.com/spreadsheets/d/1uQ4yiNhAtltqpuXjieBqxY070FLNct2JiyWKS23UeHc/edit?usp=sharing)

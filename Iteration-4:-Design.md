@@ -14,14 +14,30 @@ The primary design goals for our system is to enhance its capabilities and user 
 2.Logistics Challenges (LC): Issues or obstacles related to the management of the flow of resources, such as supply chain disruptions or inventory shortages.
 3.Data Security (DS): Measures and protocols implemented to protect data from unauthorized access, breaches, or theft.
 4.Refined Predictive Models (RPM): Advanced and optimized algorithms used to improve the accuracy of predictions based on input data.
+5. ISS: Inventory Supply System
+6. RS: Russian
+7. US: United States (NASA Side of ISS)
+8. USOS: US Orbital Segment
+9. O2: Oxygen
+10. N2: Nitrogen
+11. USOS O2 (kg): Indicates USOS O2 supply on ISS at the time of the report
+12. RS O2 (kg): Indicates RS O2 supply on ISS at the time of the report
+13. US N2 (kg): Indicates USOS N2 supply on ISS at the time of the report
+14. RS N2 (kg): Indicates RS N2 supply on ISS at the time of the report
+15. Adjusted O2 (kg): Indicates USOS O2 supply on ISS at the time of the report
+16. Adjusted N2 (kg): Indicates USOS O2 supply on ISS at the time of the report
+17. Resupply O2 (kg): Indicates O2 that is resupplied by a visiting cargo vehicle
+18. Resupply N2 (kg): Indicates N2 that is resupplied by a visiting cargo vehicle
+19. Resupply Air (kg): Indicates 80/20 N2/O2 mix air that is resupplied by a visiting cargo vehicle
+
 
 ## iv. References
 https://drive.google.com/drive/u/2/folders/1QjZAWA7KyjAwYDQU2jbEDuHuvXdkoxZB
 
-## v. Overview
+https://dev.mysql.com/doc/refman/8.0/en/database-use.html
 
-# Current software architecture
- Can Skip if we do not have ready!
+## v. Overview
+The primary goal of this project is to develop a system that efficiently manages and analyzes data related to resource consumption, logistics challenges, and predictive modeling. The system aims to provide actionable insights, ensuring optimal resource allocation and addressing potential challenges proactively.
 
 # Proposed software architecture
 ## i. Overview

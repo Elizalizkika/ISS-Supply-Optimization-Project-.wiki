@@ -2,9 +2,13 @@
 
 ## Introduction
 i. Purpose of the system
+
 ii. Design goals
+
 iii. Definitions, acronyms, and abbreviations
+
 iv. References
+
 v. Overview
 
 
@@ -13,11 +17,17 @@ Explain the existing system (if there is no existing system, you are designing a
 
 # Proposed software architecture
 i. Overview
+
 ii. Subsystem decomposition
+
 iii. Hardware/software mapping
+
 iv. Persistent data management
+
 v. Access control and security
+
 vi. Global software control
+
 vii. Boundary conditions
 
 

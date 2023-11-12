@@ -73,6 +73,30 @@ The System is architecturally designed to be robust, scalable, and modular. The 
 ### v. Access control and security
 
 ### vi. Global software control
+**Centralized Error Handling:**
+* All errors, whether they arise from user input, system operations, or external integrations, are directed to a centralized error-handling module.
+* This module categorizes errors, logs them for future analysis, and provides appropriate feedback to the user or system.
+
+**Data Flow Control:**
+* A dedicated mechanism ensures that data flows seamlessly between different components of the software.
+* It checks for data integrity, manages data transformations, and ensures that data reaches its intended destination without loss or corruption.
+
+**Synchronization & Coordination:**
+* In cases where multiple processes or threads are running concurrently, synchronization mechanisms ensure that they operate without conflict.
+* Coordination ensures that tasks are executed in the right order, especially when there are dependencies between them.
+
+**State Management:**
+* The software maintains a clear understanding of its current state and the state of its various components.
+* This aids in providing consistent user experiences, especially in scenarios where the user might return to a previous task or when recovering from interruptions.
+
+**Security Protocols:**
+* Global control also encompasses security measures to ensure that all operations are secure.
+* This includes authentication, authorization, data encryption, and other security protocols to protect user data and system integrity.
+
+**Feedback Mechanisms:**
+* The system provides real-time feedback to users about their actions, ensuring they are always informed.
+* This includes success messages, error alerts, and progress indicators.
+
 
 ### vii. Boundary conditions
 

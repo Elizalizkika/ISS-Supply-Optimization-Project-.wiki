@@ -12,9 +12,6 @@ iv. References
 v. Overview
 
 
-## Current software architecture
-Explain the existing system (if there is no existing system, you are designing a new system, then skip this part).
-
 # Proposed software architecture
 i. Overview
 

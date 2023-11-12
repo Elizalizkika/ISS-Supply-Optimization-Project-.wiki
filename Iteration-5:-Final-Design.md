@@ -16,6 +16,7 @@ v. Overview
 i. Overview
 
 ii. Subsystem decomposition
+![Subsystem decomposition drawio](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/6b59c7dd-4a94-4c90-b4c1-694eb50fd94e)
 
 iii. Hardware/software mapping
 
@@ -29,6 +30,7 @@ vii. Boundary conditions
 
 
 # Subsystem services
+![Subsystem services drawio](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/08af4619-d195-429c-99ab-6325b5b27713)
 
 
 # Implementation

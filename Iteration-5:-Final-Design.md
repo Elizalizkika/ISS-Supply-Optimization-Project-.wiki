@@ -99,6 +99,44 @@ The System is architecturally designed to be robust, scalable, and modular. The 
 
 
 ### vii. Boundary conditions
+### Startup Boundary Conditions:
+**System Initialization:**
+* Upon startup, the system will perform a self-check to ensure all modules and components are functioning correctly.
+* Necessary resources, such as memory and database connections, are allocated.
+
+**User Authentication:**
+* Before accessing core functionalities, users must be authenticated. The system will prompt for user credentials and verify them against the stored data.
+
+**Data Retrieval:**
+* The system will fetch the latest data from the database, ensuring users have up-to-date information right from startup.
+
+**Session Restoration:**
+* If a user had an active session during the last system use, the system would offer to restore the session, allowing users to pick up where they left off.
+
+**Data Backup:**
+* Before shutting down, the system will back up all recent changes and transactions to the database, ensuring data integrity.
+
+**Resource Deallocation:**
+* All allocated resources, such as memory and database connections, are properly deallocated to prevent leaks.
+
+**User Notification:**
+* Users will be notified of the impending shutdown and given the option to save their work or delay the shutdown if they're in the middle of critical tasks.
+
+**Error Logging:**
+* Any errors or issues encountered during the system's operation will be logged, providing insights for future troubleshooting.
+
+### Error Boundary Conditions:
+**Error Detection:**
+* The system continuously monitors operations and will detect anomalies or errors in real-time.
+
+**User Notification:**
+* In the event of an error, users will be promptly notified with a descriptive error message, guiding them on potential corrective actions.
+
+**Recovery Mechanism:**
+* The system will attempt to recover from errors automatically, restoring it to a stable state. If auto-recovery isn't possible, users will be guided on manual recovery steps.
+
+**Error Logging:**
+* All errors, along with their metadata, will be logged for future analysis and troubleshooting.
 
 
 # Subsystem services
@@ -107,6 +145,8 @@ The System is architecturally designed to be robust, scalable, and modular. The 
 
 # Implementation
 * List the code structure (GitHub subfolders) here with brief description of each subfolder, and main responsible developers for each.
+
+
 
 # Glossary
 

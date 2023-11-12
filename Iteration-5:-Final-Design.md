@@ -54,21 +54,27 @@ The primary goal of this project is to develop a system that efficiently manages
 
 The System is architecturally designed to be robust, scalable, and modular. The architecture is built upon the principles of separation of concerns and modularity, ensuring each component functions independently while seamlessly integrating with others.
 
+1. Data Input Component: Facilitates the input of ISS data, ensuring data integrity and validation.
+2. Predictive Analysis Component: Uses historical data to forecast future needs, leveraging advanced algorithms and models.
+3. Logistics Challenge Identifier: Monitors resource levels in real-time, identifying and alerting about potential supply threshold violations.
+4. Data Security Module: A dedicated module ensuring that all data transactions are encrypted and secure, prioritizing user privacy and data protection.
 
-ii. Subsystem decomposition
+
+
+### ii. Subsystem decomposition
 ![Subsystem decomposition drawio](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/6b59c7dd-4a94-4c90-b4c1-694eb50fd94e)
 
-iii. Hardware/software mapping
+### iii. Hardware/software mapping
 
-iv. Persistent data management
+### iv. Persistent data management
 ![278910422-d140b107-79e2-475f-a885-3ca99cefa5e1](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/5cd576b7-113d-4f43-9b4b-c51287eac6cf)
 
 
-v. Access control and security
+### v. Access control and security
 
-vi. Global software control
+### vi. Global software control
 
-vii. Boundary conditions
+### vii. Boundary conditions
 
 
 # Subsystem services

@@ -21,6 +21,8 @@ ii. Subsystem decomposition
 iii. Hardware/software mapping
 
 iv. Persistent data management
+![278910422-d140b107-79e2-475f-a885-3ca99cefa5e1](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/5cd576b7-113d-4f43-9b4b-c51287eac6cf)
+
 
 v. Access control and security
 

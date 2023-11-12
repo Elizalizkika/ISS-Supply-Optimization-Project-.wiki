@@ -1,9 +1,21 @@
 # System Design Document (SDD)
 
 ## Introduction
-i. Purpose of the system
+i. Purpose of the system:
 
-ii. Design goals
+The purpose of the system is to provide the users with a comprehensive tool for historical data analysis and predictive supply management. Users can compare historical data trends with threshold values gaining insights for informed decision making. The application will employ advanced algorithms to determine when supplies reach critical levels enabling resource optimization.
+
+ii. Design goals:
+
+The primary design goals for our system is to enhance its capabilities and user experience.
+
+1. Predictive Analysis Interface: A refined user interface that allows users to easily input data and view predictive analysis results, ensuring clarity and ease of use.
+    
+ 2. Refined Predictive Model Tools: Enhanced tools for refining predictive models, allowing users to adjust parameters and view different predictive scenarios.
+    
+   3. Provider Search: A feature that allows users to search for providers or resources within the system, ensuring quick access to essential services.
+ 
+
 
 iii. Definitions, acronyms, and abbreviations
 

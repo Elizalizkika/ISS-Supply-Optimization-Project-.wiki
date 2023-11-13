@@ -207,4 +207,7 @@ All tables above are connected thorough the date as each part was brought with o
 
 # Appendix: **Project Plan**
 
+As the deadline approaches, we are focused on integrating the different parts together now and making sure they work together well. We are finishing any front end or back end procedure's that need to be finished in order to start integration of all parts. We will then focus on ensuring the program runs correctly and debug any issues that may arise. 
+
+![278935301-ee50467b-dc16-47a7-9012-609cdc3b229e](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/4ad3bbf1-7c26-4763-a007-395d73c88793)
 

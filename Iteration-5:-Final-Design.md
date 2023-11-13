@@ -197,6 +197,52 @@ All tables above are connected thorough the date as each part was brought with o
 * Database: Stores all ISS consumables and stores user information:          |      Developer: Luis
 
 
+*User Information |  Developers: Seunghyun Cho
+Contains all necessary components for user profiles, authentication and user access management.
+-User Profiles
+	Register.php 
+-Authentication
+	Login.php  
+-User Access
+	Config.php  
+
+
+*User Interface | Developers: Elizabeth Robles
+Handles user interface components and modules.
+	Index.html  
+	Styles.css   
+	scripts.js 
+	View_refined_results.js  
+
+
+*Process Layer | Developers: Sundarith Heng, Chaeyeon Seo
+Involves processing and analyzing data.
+-Predictive Analysis 
+	predict_Future_Needs.py
+-Evaluate Data
+	filter_data.py
+        accuracy_of_data.py
+
+
+*Import Data Layer. | Developers: Luis Arreola
+Deals with importing, validating and cleansing data.
+-Cleanse Data 
+	formatDate.py
+	selectColumn.py
+-Validate Data
+        validateData.py
+
+
+*Examination Layer | Developers: Sundarith Heng, Chaeyeon Seo, Luis Arreola, Seunghyun Cho Elizabeth Robles
+Examines data for threshold violations and refines data.
+-Threshold Violations 
+	monitorSupplyLevels.py
+-Refine Data
+	editThresholds.py
+	
+
+
+
 # Glossary
 * Login: Before logging in, users are not allowed to see the data. There will be no information provided due to the security. Once logged in, they have access to the data and prediction program.
 * Create an account: The user needs to verify they have access to the data (for example, through company email)

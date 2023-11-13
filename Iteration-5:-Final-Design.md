@@ -198,17 +198,17 @@ All tables above are connected thorough the date as each part was brought with o
 
 
 ### User Information |  Developers: Seunghyun Cho
-* Contains all necessary components for user profiles, authentication and user access management.
--User Profiles
+Contains all necessary components for user profiles, authentication and user access management.
+* User Profiles
 	Register.php 
--Authentication
+* Authentication
 	Login.php  
--User Access
+* User Access
 	Config.php  
 
 
 ### User Interface | Developers: Elizabeth Robles
-* Handles user interface components and modules.
+Handles user interface components and modules.
 	Index.html  
 	Styles.css   
 	scripts.js 
@@ -216,28 +216,28 @@ All tables above are connected thorough the date as each part was brought with o
 
 
 ### Process Layer | Developers: Sundarith Heng, Chaeyeon Seo
-* Involves processing and analyzing data.
--Predictive Analysis 
+Involves processing and analyzing data.
+* Predictive Analysis 
 	predict_Future_Needs.py
--Evaluate Data
+* Evaluate Data
 	filter_data.py
         accuracy_of_data.py
 
 
 ### Import Data Layer. | Developers: Luis Arreola
-* Deals with importing, validating and cleansing data.
--Cleanse Data 
+Deals with importing, validating and cleansing data.
+* Cleanse Data 
 	formatDate.py
 	selectColumn.py
--Validate Data
+* Validate Data
         validateData.py
 
 
 ### Examination Layer | Developers: Sundarith Heng, Chaeyeon Seo, Luis Arreola, Seunghyun Cho Elizabeth Robles
-* Examines data for threshold violations and refines data.
--Threshold Violations 
+Examines data for threshold violations and refines data.
+* Threshold Violations 
 	monitorSupplyLevels.py
--Refine Data
+* Refine Data
 	editThresholds.py
 	
 

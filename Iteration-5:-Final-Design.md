@@ -71,14 +71,14 @@ The System is architecturally designed to be robust, scalable, and modular. The 
 
 **Users**
 * Users table will be used to login to the app with their email / username. 
-* The users table will keep track of the permissions level the user has which whill be a foreign key from the Permission Level table.
+* The users table will keep track of the permissions level the user has which will be a foreign key from the Permission Level table.
 
 **Password Table**
 * Will be used to store users password which will connect to the users table having their username as a foreign key.
 * No two users will have the same username ensuring that usernames cannot be mixed up.
 
 **Permission Level**
-* Store the users permission level for the app, this can mean that some users may only look at data while others can edit and add data depending on their persmission level.
+* Store the users permission level for the app, this can mean that some users may only look at data while others can edit and add data depending on their permission level.
 * The username will be the foreign key that comes from the users table specifically the Username column.
 
 **US Water Use**
@@ -88,16 +88,33 @@ The System is architecturally designed to be robust, scalable, and modular. The 
 
 **Russian Water Use**
 * This table stores the overall water usage for the Russian side of the space station.
-* The table stores how much water is currently being used by differnt parts of the Russian side of the vehicle. 
+* The table stores how much water is currently being used by different parts of the Russian side of the vehicle. 
 * This table has a foreign key from the Threshold limits tables that stores the threshold value for water use in the water limit column in the US water use table.
 
 **Threshold Limit**
 * This table holds the limits for how much of a supplies should be on board the space station at all times.
-* These values are used to ensure their is always certain supplies like food or water on the space station to ensure astrounats will not go thirsty of hungry. 
-* These limits are important when calculating predecitions for future space mission to the ISS. 
+* These values are used to ensure their is always certain supplies like food or water on the space station to ensure astronauts will not go thirsty of hungry. 
+* These limits are important when calculating predictions for future space mission to the ISS. 
 
 **Crew Flight Plan**
-* 
+* This table holds the schedule for who will be onboard a ship to the ISS as well as where they are from.
+
+**ISS Flight Plan**
+* This table hold the schedule for when previous or future mission to the station will happen. 
+*It keeps track of the vehicle name, where it will be docking on the ISS, as well as other information about the mission.
+
+**Gas Consumption**
+* This table holds how much Oxygen and Nitrogen the Russian and NASA side use.
+* It takes into account how much they have after a resupply, keeping track of each resupply.
+* This table has a foreign key from the Threshold limits tables that stores the threshold value for gas.
+
+
+**Consumable Stored Items**
+* This table holds the most information about any and all items aboard the space station. This keeps track of where it is stored as well the attributes of the item.
+* The table connects to the ISS Flight Plan to help show which vehicle it came from and when the item arrived on the ISS.
+
+
+All tables above are connected thorough the date as each part was brought with other items to the station. 
 
 
 

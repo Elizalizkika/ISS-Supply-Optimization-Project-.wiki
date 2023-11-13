@@ -69,6 +69,37 @@ The System is architecturally designed to be robust, scalable, and modular. The 
 ### iv. Persistent data management
 ![278910422-d140b107-79e2-475f-a885-3ca99cefa5e1](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/5cd576b7-113d-4f43-9b4b-c51287eac6cf)
 
+**Users**
+* Users table will be used to login to the app with their email / username. 
+* The users table will keep track of the permissions level the user has which whill be a foreign key from the Permission Level table.
+
+**Password Table**
+* Will be used to store users password which will connect to the users table having their username as a foreign key.
+* No two users will have the same username ensuring that usernames cannot be mixed up.
+
+**Permission Level**
+* Store the users permission level for the app, this can mean that some users may only look at data while others can edit and add data depending on their persmission level.
+* The username will be the foreign key that comes from the users table specifically the Username column.
+
+**US Water Use**
+* This table stores the overall water usage for the NASA side of the space station.
+* The table stores how much water is currently on bored, how much was brought from a resupply, and how much water use is predicted to be used.
+* This table has a foreign key from the Threshold limits tables that stores the threshold value for water use in the water limit column in the US water use table.
+
+**Russian Water Use**
+* This table stores the overall water usage for the Russian side of the space station.
+* The table stores how much water is currently being used by differnt parts of the Russian side of the vehicle. 
+* This table has a foreign key from the Threshold limits tables that stores the threshold value for water use in the water limit column in the US water use table.
+
+**Threshold Limit**
+* This table holds the limits for how much of a supplies should be on board the space station at all times.
+* These values are used to ensure their is always certain supplies like food or water on the space station to ensure astrounats will not go thirsty of hungry. 
+* These limits are important when calculating predecitions for future space mission to the ISS. 
+
+**Crew Flight Plan**
+* 
+
+
 
 ### v. Access control and security
 

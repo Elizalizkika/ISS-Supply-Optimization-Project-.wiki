@@ -197,8 +197,8 @@ All tables above are connected thorough the date as each part was brought with o
 * Database: Stores all ISS consumables and stores user information:          |      Developer: Luis
 
 
-*User Information |  Developers: Seunghyun Cho
-Contains all necessary components for user profiles, authentication and user access management.
+# User Information |  Developers: Seunghyun Cho
+* Contains all necessary components for user profiles, authentication and user access management.
 -User Profiles
 	Register.php 
 -Authentication
@@ -207,16 +207,16 @@ Contains all necessary components for user profiles, authentication and user acc
 	Config.php  
 
 
-*User Interface | Developers: Elizabeth Robles
-Handles user interface components and modules.
+# User Interface | Developers: Elizabeth Robles
+* Handles user interface components and modules.
 	Index.html  
 	Styles.css   
 	scripts.js 
 	View_refined_results.js  
 
 
-*Process Layer | Developers: Sundarith Heng, Chaeyeon Seo
-Involves processing and analyzing data.
+# Process Layer | Developers: Sundarith Heng, Chaeyeon Seo
+* Involves processing and analyzing data.
 -Predictive Analysis 
 	predict_Future_Needs.py
 -Evaluate Data
@@ -224,8 +224,8 @@ Involves processing and analyzing data.
         accuracy_of_data.py
 
 
-*Import Data Layer. | Developers: Luis Arreola
-Deals with importing, validating and cleansing data.
+# Import Data Layer. | Developers: Luis Arreola
+* Deals with importing, validating and cleansing data.
 -Cleanse Data 
 	formatDate.py
 	selectColumn.py
@@ -233,8 +233,8 @@ Deals with importing, validating and cleansing data.
         validateData.py
 
 
-*Examination Layer | Developers: Sundarith Heng, Chaeyeon Seo, Luis Arreola, Seunghyun Cho Elizabeth Robles
-Examines data for threshold violations and refines data.
+# Examination Layer | Developers: Sundarith Heng, Chaeyeon Seo, Luis Arreola, Seunghyun Cho Elizabeth Robles
+* Examines data for threshold violations and refines data.
 -Threshold Violations 
 	monitorSupplyLevels.py
 -Refine Data

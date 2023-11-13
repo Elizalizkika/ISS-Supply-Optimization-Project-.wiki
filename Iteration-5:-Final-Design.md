@@ -192,8 +192,9 @@ All tables above are connected thorough the date as each part was brought with o
 
 
 # Implementation
-* List the code structure (GitHub subfolders) here with brief description of each subfolder, and main responsible developers for each.
-
+* Prediction Model: Makes predictions using the information from the database:  |   Developer: Sun, Chaeyeon 
+* User Interface: What the user will interact with to edit and produce results from predictive model: | Developer: Elizabeth, Seunghyun 
+* Database: Stores all ISS consumables and stores user information:          |      Developer: Luis
 
 
 # Glossary

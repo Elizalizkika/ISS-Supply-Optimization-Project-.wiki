@@ -197,7 +197,7 @@ All tables above are connected thorough the date as each part was brought with o
 * Database: Stores all ISS consumables and stores user information:          |      Developer: Luis
 
 
-# User Information |  Developers: Seunghyun Cho
+### User Information |  Developers: Seunghyun Cho
 * Contains all necessary components for user profiles, authentication and user access management.
 -User Profiles
 	Register.php 
@@ -207,7 +207,7 @@ All tables above are connected thorough the date as each part was brought with o
 	Config.php  
 
 
-# User Interface | Developers: Elizabeth Robles
+### User Interface | Developers: Elizabeth Robles
 * Handles user interface components and modules.
 	Index.html  
 	Styles.css   
@@ -215,7 +215,7 @@ All tables above are connected thorough the date as each part was brought with o
 	View_refined_results.js  
 
 
-# Process Layer | Developers: Sundarith Heng, Chaeyeon Seo
+### Process Layer | Developers: Sundarith Heng, Chaeyeon Seo
 * Involves processing and analyzing data.
 -Predictive Analysis 
 	predict_Future_Needs.py
@@ -224,7 +224,7 @@ All tables above are connected thorough the date as each part was brought with o
         accuracy_of_data.py
 
 
-# Import Data Layer. | Developers: Luis Arreola
+### Import Data Layer. | Developers: Luis Arreola
 * Deals with importing, validating and cleansing data.
 -Cleanse Data 
 	formatDate.py
@@ -233,7 +233,7 @@ All tables above are connected thorough the date as each part was brought with o
         validateData.py
 
 
-# Examination Layer | Developers: Sundarith Heng, Chaeyeon Seo, Luis Arreola, Seunghyun Cho Elizabeth Robles
+### Examination Layer | Developers: Sundarith Heng, Chaeyeon Seo, Luis Arreola, Seunghyun Cho Elizabeth Robles
 * Examines data for threshold violations and refines data.
 -Threshold Violations 
 	monitorSupplyLevels.py

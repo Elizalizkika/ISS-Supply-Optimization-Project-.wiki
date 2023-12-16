@@ -1,5 +1,21 @@
 Welcome to the ISS-Supply-Optimization-Project- wiki!
 
+# About
+
+Team: Sundarith Heng, Chaeyeon Seo, Elizabeth Robles, Seunghyun Cho, Luis Arreola
+
+Angelo State University 
+
+Fall 2023
+
+Class: 4306 Software Engineering
+
+
+# Description
+
+![image](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/b753d5d2-dee9-4e1d-9672-5912119d1cc4)
+
+
 # Project Iterations:
 ## [Iteration 1: Requirements](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/wiki/Iteration-1-Requirements#barrios-iss-supply-optimization-project)
 

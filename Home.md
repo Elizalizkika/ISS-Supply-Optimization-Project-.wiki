@@ -13,7 +13,8 @@ Class: 4306 Software Engineering
 
 # Description
 
-![image](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/assets/144821207/b753d5d2-dee9-4e1d-9672-5912119d1cc4)
+This application is designed to evaluate and provide valuable insights and predictions regarding consumable usage rates, resupply logistics constraints, and the accuracy of previous projections. These insights will be based on various factors, including the ISS vehicle traffic schedule, crew complement, minimum supply thresholds, and historical supply actuals. The main goal is to enhance the efficiency and effectiveness of the supply chain to the ISS.
+
 
 
 # Project Iterations:

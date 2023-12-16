@@ -5,6 +5,9 @@
 # User Manual PDF
 [user-manual.pdf](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/files/13691467/user-manual.pdf)
 
+# Installation Manual PDF
+[Installation_TTM.pdf](https://github.com/Elizalizkika/ISS-Supply-Optimization-Project-/files/13691508/Installation_TTM.pdf)
+
 
 # Demo Video
 
